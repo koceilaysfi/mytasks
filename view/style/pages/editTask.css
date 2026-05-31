@@ -1,0 +1,11 @@
+.edit-task-container {
+  display: grid;
+  padding-top: 1rem;
+  gap: 2rem;
+  grid-template-columns: 1fr 4fr;
+}
+.edit-task-container aside {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}

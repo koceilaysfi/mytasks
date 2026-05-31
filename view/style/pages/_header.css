@@ -1,0 +1,31 @@
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 3;
+  background: var(--white-color);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #eee;
+  display: flex;
+  align-items: center;
+  padding: 15px 40px;
+}
+.nav-bar,
+.nav-links-container,
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.brand {
+  font-size: var(--font-size-lg);
+  font-weight: 900;
+  color: var(--text-color);
+}
+.nav-bar {
+  flex: 1;
+}
+.nav-links-container {
+  flex: 1;
+  justify-content: space-between;
+}

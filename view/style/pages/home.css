@@ -1,0 +1,190 @@
+.search-add-container {
+  display: flex;
+  gap: 0.5rem;
+}
+.search-add-container input {
+  flex: 1;
+}
+.search-input {
+  padding-left: 1rem;
+  background-color: var(--white-color);
+}
+.search-btn {
+  padding: 1rem;
+  background-color: transparent;
+  width: fit-content;
+}
+.add-task-btn {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  padding: 1rem;
+}
+.filters-container {
+  background-color: var(--white-color);
+  padding: 1rem;
+  border-radius: var(--radius-md);
+}
+.filters-container > div {
+  display: flex;
+  justify-content: space-between;
+}
+.filters-container > div button {
+  color: var(--text-muted);
+  border: 0;
+  outline: 0;
+  cursor: pointer;
+  height: fit-content;
+  background-color: transparent;
+}
+.filters-container > div button i {
+  margin-right: 0.5rem;
+}
+
+.filters-container p {
+  margin: 0 0 1rem 0;
+  color: var(--text-muted);
+}
+.filters-container p i {
+  margin-right: 1rem;
+}
+.filters-form {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.filter-container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.filter-container label {
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+  margin-bottom: 0.3rem;
+}
+.content-container {
+  background-color: var(--white-color);
+  border-radius: var(--radius-md);
+  flex: 1;
+  padding: 1rem 2rem;
+}
+.empty-content {
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.content-container table {
+  width: 100%;
+}
+table tr {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(7, 1fr);
+}
+tr {
+  padding: 1rem 0;
+}
+table th {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: start;
+  display: flex;
+  justify-content: space-between;
+}
+table th div {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-right: 0.5rem;
+}
+table th i {
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+table th i:hover {
+  color: var(--text-color);
+}
+
+.action-col {
+  display: flex;
+  gap: 1rem;
+}
+.action-col i {
+  font-size: 1.5rem;
+}
+.fa-trash {
+  color: var(--danger-color);
+}
+.fa-pen-to-square {
+  color: var(--slate-color);
+}
+td {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 0.25rem 0;
+}
+.pagination-handler {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#max-pages {
+  width: fit-content;
+}
+.pagination-handler > div {
+  display: flex;
+}
+.pagination-btn,
+.current-page {
+  width: 32px;
+  height: 32px;
+}
+.current-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.25rem;
+  color: var(--text-color);
+  font-weight: 500;
+}
+.previous-btn,
+.next-btn {
+  border: 0;
+  outline: 0;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  background-color: var(--primary-color);
+  color: var(--white-color);
+}
+.previous-btn:disabled,
+.next-btn:disabled {
+  opacity: 0.5;
+}
+.not-found-tasks {
+  display: flex;
+  color: var(--text-color);
+  font-size: 2rem;
+  font-weight: 500;
+  justify-content: center;
+  margin: 2rem 0;
+}
+.notification-container {
+  background-color: var(--danger-color);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  color: var(--white-color);
+}
+.notification-container p {
+  color: var(--white-color);
+}

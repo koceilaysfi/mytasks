@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-base);
+  line-height: 1.5;
+  color: var(--text-color);
+  background-color: var(--background-color);
+  margin: 0;
+  min-height: calc(100vh - 61px);
+  display: flex;
+  flex-direction: column;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-family-base);
+  font-weight: 700;
+  color: var(--text-color);
+  margin: 0;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.75rem;
+}
+
+h4 {
+  font-size: 1.5rem;
+}
+
+h5 {
+  font-size: 1.25rem;
+}
+
+h6 {
+  font-size: 1rem;
+}
+
+p {
+  font-size: 1rem;
+  margin-top: 0;
+  margin-bottom: var(--spacing-md);
+}
+
+a {
+  text-decoration: none;
+  color: var(--primary-color);
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+ul,
+ol {
+  list-style-type: none;
+}
+input, select {
+  outline: 0;
+  padding: 1rem;
+  background-color: var(--background-input);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+}
+.btn {
+  border: 0;
+  outline: 0;
+  padding: 0.5rem;
+  width: 100%;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+.primary-btn {
+  color: var(--white-color);
+  border-radius: 30px;
+  background-color: var(--primary-color);
+}
+.input-container {
+  display: flex;
+  flex-direction: column;
+}
+.error {
+  color: var(--danger-color);
+}
+.input-container label {
+  font-weight: 600;
+}
+.container {
+  flex: 1;
+  position: relative;
+  top: 61px;
+  padding: 1rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.card {
+  padding: 0rem 2rem;
+  background-color: var(--background-card);
+  border-radius: var(--radius-md);
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+}
+
+.delete-confirmation {
+  position: fixed;
+  max-width: 400px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--background-card);
+  padding: 1rem;
+  border-radius: var(--radius-md);
+  z-index: 1001;
+}
+.delete-confirmation h3 {
+  margin-bottom: 1rem;
+  color: var(--text-color);
+  font-size: 1.5rem;
+}
+.delete-confirmation h3 i {
+  margin-right: 1rem;
+  color: var(--warning-color);
+}
+.delete-confirmation p {
+  color: var(--text-muted);
+}
+.delete-confirmation .btn-container {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+}
+.delete-confirmation button {
+  flex: 1;
+  border-radius: var(--radius-md);
+}
+.cancel-btn {
+  color: var(--text-muted);
+  background-color: var(--background-color);
+}
+.confirmation-btn {
+  color: var(--white-color);
+  background-color: var(--danger-color);
+}

@@ -1,0 +1,28 @@
+.new-container {
+  padding: 1rem 10rem;
+}
+.new-container > a {
+  font-weight: 500;
+}
+.new-container > .card {
+  border-top: 5px solid var(--purple-color);
+  height: fit-content;
+}
+.card form {
+  width: 100%;
+}
+.new-container #description {
+  height: 75px;
+  resize: none;
+  padding: 0.5rem;
+}
+.new-container .btn-container {
+  display: flex;
+  justify-content: flex-end;
+}
+.new-container .btn-container > * {
+  width: fit-content;
+}
+.new-container .btn-container .btn {
+  padding: 0.5rem 2rem;
+}

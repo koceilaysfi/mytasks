@@ -1,0 +1,99 @@
+.categories-container {
+  padding-bottom: 2rem;
+}
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.page-header .primary-btn {
+  height: fit-content;
+  padding: 0.5rem 1rem;
+}
+.page-header-text h1 {
+  margin-bottom: 1rem;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.section-label hr {
+  flex: 1;
+  border: none;
+  border-top: 1px solid var(--slate-color);
+}
+
+.section-label span {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-outline);
+  white-space: nowrap;
+}
+
+.glass-card {
+  background-color: var(--background-card);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border-left-width: 3px;
+  border-left-style: solid;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
+.grid-default {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+.card-default {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  font-size: 1.3rem;
+  gap: 0.5rem;
+}
+.card-default h3 {
+  font-size: 1.5rem;
+}
+.card-default p {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-top: 0.25rem;
+  line-height: 1.5;
+}
+.grid-personal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.grid-personal p {
+  width: 100%;
+  padding: 1rem 0;
+  text-align: center;
+}
+.personal-card {
+  flex: 1;
+  padding: 1rem;
+  display: flex;
+  gap: 1.5rem;
+  min-width: fit-content;
+  justify-content: space-between;
+  align-items: center;
+}
+.personal-card h3 {
+  font-size: 1.5rem;
+}
+.action-container {
+  align-self: flex-end;
+  display: flex;
+  gap: 1rem;
+}
+
+.action-container i {
+  font-size: 1rem;
+}
