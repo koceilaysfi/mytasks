@@ -36,6 +36,14 @@ class UserController
     }
     public function delete(PDO $connexion, string $userId): void
     {
+        if (!isset($_SESSION["userId"])) {
+            require_once "./view/error_auth.php";
+            return;
+        }
+        if ($userId !== $_SESSION["userId"]) {
+            require_once "./view/error_forbidden.php";
+            return;
+        }
         $user = new User($connexion);
         $res = $user->deleteUser($userId);
         if ($res === -1) {
